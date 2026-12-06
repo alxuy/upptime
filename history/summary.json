@@ -4,10 +4,10 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "up",
+    "status": "down",
     "uptime": "98.82%",
-    "uptimeDay": "33.60%",
-    "uptimeWeek": "4.80%",
+    "uptimeDay": "62.88%",
+    "uptimeWeek": "8.98%",
     "uptimeMonth": "40.96%",
     "uptimeYear": "94.65%",
     "time": 912,
@@ -40,7 +40,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 1440,
       "2026-11-24": 1440,
-      "2026-12-06": 224
+      "2026-12-06": 225
     }
   },
   {
@@ -78,7 +78,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.96%",
+    "uptime": "42.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -89,7 +89,7 @@
     "timeMonth": 0,
     "timeYear": 549,
     "dailyMinutesDown": {
-      "2026-12-06": 327,
+      "2026-12-06": 750,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
