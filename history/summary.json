@@ -4,17 +4,17 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "up",
+    "status": "down",
     "uptime": "98.53%",
-    "uptimeDay": "38.26%",
-    "uptimeWeek": "23.24%",
+    "uptimeDay": "66.44%",
+    "uptimeWeek": "26.99%",
     "uptimeMonth": "24.39%",
     "uptimeYear": "93.27%",
-    "time": 917,
+    "time": 916,
     "timeDay": 1713,
-    "timeWeek": 1280,
+    "timeWeek": 1244,
     "timeMonth": 1125,
-    "timeYear": 914,
+    "timeYear": 913,
     "dailyMinutesDown": {
       "2025-12-19": 660,
       "2025-12-18": 993,
@@ -46,7 +46,8 @@
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1400,
-      "2026-12-12": 605
+      "2026-12-12": 605,
+      "2026-12-13": 0
     }
   },
   {
@@ -64,7 +65,7 @@
     "timeDay": 1316,
     "timeWeek": 1138,
     "timeMonth": 1150,
-    "timeYear": 1176,
+    "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-02-08": 34,
       "2026-07-16": 1188,
@@ -84,7 +85,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.79%",
+    "uptime": "42.78%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -93,9 +94,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 552,
+    "timeYear": 551,
     "dailyMinutesDown": {
-      "2026-12-12": 803,
+      "2026-12-13": 122,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -458,8 +460,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   },
   {
@@ -477,7 +478,7 @@
     "timeDay": 446,
     "timeWeek": 540,
     "timeMonth": 641,
-    "timeYear": 1030,
+    "timeYear": 1031,
     "dailyMinutesDown": {
       "2026-03-17": 57,
       "2026-04-28": 49,
@@ -519,7 +520,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.intense-parapente.fr.ico",
     "slug": "intense-parapente",
     "status": "up",
-    "uptime": "95.30%",
+    "uptime": "95.31%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
