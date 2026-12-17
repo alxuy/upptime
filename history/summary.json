@@ -4,11 +4,11 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "up",
+    "status": "down",
     "uptime": "98.32%",
-    "uptimeDay": "0.61%",
-    "uptimeWeek": "28.03%",
-    "uptimeMonth": "12.32%",
+    "uptimeDay": "16.59%",
+    "uptimeWeek": "30.39%",
+    "uptimeMonth": "12.86%",
     "uptimeYear": "92.26%",
     "time": 920,
     "timeDay": 1782,
@@ -51,7 +51,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1318,
       "2026-12-16": 462,
-      "2026-12-17": 1101
+      "2026-12-17": 1102
     }
   },
   {
@@ -100,7 +100,7 @@
     "timeMonth": 0,
     "timeYear": 552,
     "dailyMinutesDown": {
-      "2026-12-17": 1102,
+      "2026-12-17": 1341,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
