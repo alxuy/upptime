@@ -4,17 +4,17 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "down",
-    "uptime": "98.30%",
-    "uptimeDay": "16.59%",
-    "uptimeWeek": "30.39%",
+    "status": "up",
+    "uptime": "98.28%",
+    "uptimeDay": "16.62%",
+    "uptimeWeek": "29.37%",
     "uptimeMonth": "12.86%",
-    "uptimeYear": "92.20%",
+    "uptimeYear": "92.15%",
     "time": 920,
-    "timeDay": 1782,
-    "timeWeek": 1510,
-    "timeMonth": 1393,
-    "timeYear": 920,
+    "timeDay": 1290,
+    "timeWeek": 1495,
+    "timeMonth": 1339,
+    "timeYear": 921,
     "dailyMinutesDown": {
       "2025-12-19": 660,
       "2026-02-10": 255,
@@ -51,7 +51,7 @@
       "2026-12-13": 1318,
       "2026-12-16": 462,
       "2026-12-17": 1201,
-      "2026-12-18": 221
+      "2026-12-18": 820
     }
   },
   {
@@ -67,8 +67,8 @@
     "uptimeYear": "97.96%",
     "time": 1183,
     "timeDay": 1057,
-    "timeWeek": 1192,
-    "timeMonth": 1142,
+    "timeWeek": 1211,
+    "timeMonth": 1132,
     "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-02-08": 34,
@@ -89,7 +89,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.65%",
+    "uptime": "42.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -100,7 +100,7 @@
     "timeMonth": 0,
     "timeYear": 553,
     "dailyMinutesDown": {
-      "2026-12-18": 221,
+      "2026-12-18": 821,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -480,8 +480,8 @@
     "uptimeYear": "99.93%",
     "time": 904,
     "timeDay": 543,
-    "timeWeek": 616,
-    "timeMonth": 637,
+    "timeWeek": 640,
+    "timeMonth": 633,
     "timeYear": 1031,
     "dailyMinutesDown": {
       "2026-03-17": 57,
@@ -503,8 +503,8 @@
     "uptimeYear": "99.87%",
     "time": 642,
     "timeDay": 611,
-    "timeWeek": 770,
-    "timeMonth": 666,
+    "timeWeek": 805,
+    "timeMonth": 663,
     "timeYear": 648,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -531,8 +531,8 @@
     "uptimeYear": "100.00%",
     "time": 987,
     "timeDay": 761,
-    "timeWeek": 1022,
-    "timeMonth": 1040,
+    "timeWeek": 1058,
+    "timeMonth": 1028,
     "timeYear": 1006,
     "dailyMinutesDown": {}
   }
