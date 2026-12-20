@@ -4,17 +4,17 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "0.00%",
+    "status": "up",
+    "uptime": "98.19%",
+    "uptimeDay": "0.03%",
     "uptimeWeek": "19.84%",
     "uptimeMonth": "13.62%",
-    "uptimeYear": "92.03%",
-    "time": 922,
-    "timeDay": 0,
-    "timeWeek": 1434,
-    "timeMonth": 1362,
-    "timeYear": 924,
+    "uptimeYear": "91.99%",
+    "time": 923,
+    "timeDay": 1573,
+    "timeWeek": 1457,
+    "timeMonth": 1378,
+    "timeYear": 926,
     "dailyMinutesDown": {
       "2026-02-10": 255,
       "2026-04-01": 307,
@@ -52,7 +52,7 @@
       "2026-12-17": 1201,
       "2026-12-18": 1153,
       "2026-12-19": 1395,
-      "2026-12-20": 200
+      "2026-12-20": 413
     }
   },
   {
@@ -69,7 +69,7 @@
     "time": 1182,
     "timeDay": 1407,
     "timeWeek": 1206,
-    "timeMonth": 1137,
+    "timeMonth": 1133,
     "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-02-08": 34,
@@ -101,7 +101,7 @@
     "timeMonth": 0,
     "timeYear": 555,
     "dailyMinutesDown": {
-      "2026-12-20": 200,
+      "2026-12-20": 414,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -482,7 +482,7 @@
     "time": 903,
     "timeDay": 1175,
     "timeWeek": 751,
-    "timeMonth": 657,
+    "timeMonth": 656,
     "timeYear": 1034,
     "dailyMinutesDown": {
       "2026-03-17": 57,
@@ -505,7 +505,7 @@
     "time": 643,
     "timeDay": 759,
     "timeWeek": 748,
-    "timeMonth": 669,
+    "timeMonth": 661,
     "timeYear": 649,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -533,7 +533,7 @@
     "time": 987,
     "timeDay": 1024,
     "timeWeek": 995,
-    "timeMonth": 1016,
+    "timeMonth": 1013,
     "timeYear": 1006,
     "dailyMinutesDown": {}
   }
