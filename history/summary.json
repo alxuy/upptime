@@ -4,12 +4,12 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "up",
+    "status": "down",
     "uptime": "98.17%",
-    "uptimeDay": "25.52%",
-    "uptimeWeek": "23.48%",
-    "uptimeMonth": "14.46%",
-    "uptimeYear": "91.87%",
+    "uptimeDay": "34.43%",
+    "uptimeWeek": "24.75%",
+    "uptimeMonth": "14.75%",
+    "uptimeYear": "91.86%",
     "time": 923,
     "timeDay": 1506,
     "timeWeek": 1454,
@@ -52,7 +52,8 @@
       "2026-12-17": 1201,
       "2026-12-18": 1153,
       "2026-12-19": 1395,
-      "2026-12-20": 1063
+      "2026-12-20": 1063,
+      "2026-12-21": 1
     }
   },
   {
@@ -66,11 +67,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.96%",
-    "time": 1182,
-    "timeDay": 1407,
-    "timeWeek": 1228,
-    "timeMonth": 1133,
-    "timeYear": 1174,
+    "time": 1183,
+    "timeDay": 1262,
+    "timeWeek": 1232,
+    "timeMonth": 1137,
+    "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-02-08": 34,
       "2026-07-16": 1188,
@@ -101,7 +102,8 @@
     "timeMonth": 0,
     "timeYear": 553,
     "dailyMinutesDown": {
-      "2026-12-20": 1430,
+      "2026-12-21": 119,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -464,8 +466,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -479,11 +480,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 903,
-    "timeDay": 1175,
-    "timeWeek": 706,
-    "timeMonth": 656,
-    "timeYear": 1035,
+    "time": 904,
+    "timeDay": 1062,
+    "timeWeek": 751,
+    "timeMonth": 669,
+    "timeYear": 1036,
     "dailyMinutesDown": {
       "2026-03-17": 57,
       "2026-04-28": 49,
@@ -503,9 +504,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 643,
-    "timeDay": 759,
-    "timeWeek": 792,
-    "timeMonth": 661,
+    "timeDay": 733,
+    "timeWeek": 785,
+    "timeMonth": 663,
     "timeYear": 648,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -530,9 +531,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 987,
-    "timeDay": 1024,
-    "timeWeek": 1007,
+    "time": 988,
+    "timeDay": 1020,
+    "timeWeek": 1009,
     "timeMonth": 1013,
     "timeYear": 1006,
     "dailyMinutesDown": {}
