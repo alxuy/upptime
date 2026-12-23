@@ -4,16 +4,16 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "down",
-    "uptime": "98.08%",
-    "uptimeDay": "32.66%",
-    "uptimeWeek": "26.46%",
-    "uptimeMonth": "16.66%",
-    "uptimeYear": "91.46%",
+    "status": "up",
+    "uptime": "98.06%",
+    "uptimeDay": "32.69%",
+    "uptimeWeek": "21.87%",
+    "uptimeMonth": "16.20%",
+    "uptimeYear": "91.34%",
     "time": 925,
-    "timeDay": 1116,
-    "timeWeek": 1445,
-    "timeMonth": 1345,
+    "timeDay": 1021,
+    "timeWeek": 1301,
+    "timeMonth": 1315,
     "timeYear": 929,
     "dailyMinutesDown": {
       "2026-02-10": 255,
@@ -55,7 +55,7 @@
       "2026-12-20": 1063,
       "2026-12-21": 899,
       "2026-12-22": 1107,
-      "2026-12-23": 133
+      "2026-12-23": 728
     }
   },
   {
@@ -71,7 +71,7 @@
     "uptimeYear": "97.96%",
     "time": 1183,
     "timeDay": 890,
-    "timeWeek": 1251,
+    "timeWeek": 1206,
     "timeMonth": 1146,
     "timeYear": 1174,
     "dailyMinutesDown": {
@@ -93,7 +93,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.53%",
+    "uptime": "42.52%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -104,7 +104,7 @@
     "timeMonth": 0,
     "timeYear": 554,
     "dailyMinutesDown": {
-      "2026-12-23": 271,
+      "2026-12-23": 866,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -484,7 +484,7 @@
     "uptimeYear": "99.93%",
     "time": 903,
     "timeDay": 851,
-    "timeWeek": 813,
+    "timeWeek": 855,
     "timeMonth": 691,
     "timeYear": 1039,
     "dailyMinutesDown": {
@@ -507,7 +507,7 @@
     "uptimeYear": "99.87%",
     "time": 643,
     "timeDay": 545,
-    "timeWeek": 749,
+    "timeWeek": 718,
     "timeMonth": 667,
     "timeYear": 648,
     "dailyMinutesDown": {
@@ -535,7 +535,7 @@
     "uptimeYear": "100.00%",
     "time": 988,
     "timeDay": 1077,
-    "timeWeek": 980,
+    "timeWeek": 945,
     "timeMonth": 1015,
     "timeYear": 1007,
     "dailyMinutesDown": {}
