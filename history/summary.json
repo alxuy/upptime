@@ -4,16 +4,16 @@
     "url": "https://www.gites-keregal.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
-    "status": "down",
-    "uptime": "98.04%",
-    "uptimeDay": "23.70%",
-    "uptimeWeek": "22.82%",
+    "status": "up",
+    "uptime": "98.02%",
+    "uptimeDay": "23.73%",
+    "uptimeWeek": "22.83%",
     "uptimeMonth": "16.97%",
-    "uptimeYear": "91.25%",
+    "uptimeYear": "91.15%",
     "time": 926,
-    "timeDay": 830,
-    "timeWeek": 1301,
-    "timeMonth": 1315,
+    "timeDay": 873,
+    "timeWeek": 1263,
+    "timeMonth": 1293,
     "timeYear": 929,
     "dailyMinutesDown": {
       "2026-02-10": 255,
@@ -56,7 +56,7 @@
       "2026-12-21": 899,
       "2026-12-22": 1107,
       "2026-12-23": 961,
-      "2026-12-24": 278
+      "2026-12-24": 776
     }
   },
   {
@@ -73,7 +73,7 @@
     "time": 1182,
     "timeDay": 941,
     "timeWeek": 1165,
-    "timeMonth": 1139,
+    "timeMonth": 1148,
     "timeYear": 1174,
     "dailyMinutesDown": {
       "2026-02-08": 34,
@@ -94,7 +94,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.50%",
+    "uptime": "42.49%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -105,7 +105,7 @@
     "timeMonth": 0,
     "timeYear": 555,
     "dailyMinutesDown": {
-      "2026-12-24": 278,
+      "2026-12-24": 776,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -486,7 +486,7 @@
     "time": 904,
     "timeDay": 1004,
     "timeWeek": 908,
-    "timeMonth": 701,
+    "timeMonth": 707,
     "timeYear": 1041,
     "dailyMinutesDown": {
       "2026-03-17": 57,
@@ -509,7 +509,7 @@
     "time": 643,
     "timeDay": 556,
     "timeWeek": 623,
-    "timeMonth": 663,
+    "timeMonth": 670,
     "timeYear": 649,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -537,7 +537,7 @@
     "time": 987,
     "timeDay": 794,
     "timeWeek": 912,
-    "timeMonth": 1008,
+    "timeMonth": 1015,
     "timeYear": 1007,
     "dailyMinutesDown": {}
   }
