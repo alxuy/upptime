@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.gites-keregal.com.ico",
     "slug": "les-gites-de-keregal",
     "status": "down",
-    "uptime": "97.85%",
-    "uptimeDay": "14.03%",
-    "uptimeWeek": "21.06%",
+    "uptime": "97.79%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "17.86%",
     "uptimeMonth": "19.23%",
-    "uptimeYear": "90.34%",
+    "uptimeYear": "90.05%",
     "time": 927,
-    "timeDay": 1735,
+    "timeDay": 0,
     "timeWeek": 1277,
     "timeMonth": 1344,
-    "timeYear": 935,
+    "timeYear": 936,
     "dailyMinutesDown": {
       "2026-02-10": 255,
       "2026-04-01": 307,
@@ -60,7 +60,8 @@
       "2026-12-26": 1373,
       "2026-12-25": 1260,
       "2026-12-27": 1280,
-      "2026-12-28": 96
+      "2026-12-29": 340,
+      "2026-12-28": 1273
     }
   },
   {
@@ -75,10 +76,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.96%",
     "time": 1184,
-    "timeDay": 1594,
-    "timeWeek": 1238,
-    "timeMonth": 1178,
-    "timeYear": 1176,
+    "timeDay": 863,
+    "timeWeek": 1145,
+    "timeMonth": 1158,
+    "timeYear": 1175,
     "dailyMinutesDown": {
       "2026-02-08": 34,
       "2026-07-16": 1188,
@@ -98,7 +99,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lagerbedor92.fr.ico",
     "slug": "la-gerbe-d-or",
     "status": "down",
-    "uptime": "42.40%",
+    "uptime": "42.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -107,9 +108,10 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 559,
+    "timeYear": 560,
     "dailyMinutesDown": {
-      "2026-12-28": 263,
+      "2026-12-29": 340,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -472,8 +474,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -487,11 +488,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 910,
-    "timeDay": 1045,
-    "timeWeek": 988,
-    "timeMonth": 761,
-    "timeYear": 1048,
+    "time": 911,
+    "timeDay": 804,
+    "timeWeek": 971,
+    "timeMonth": 770,
+    "timeYear": 1050,
     "dailyMinutesDown": {
       "2026-03-17": 57,
       "2026-04-28": 49,
@@ -511,9 +512,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 644,
-    "timeDay": 923,
-    "timeWeek": 701,
-    "timeMonth": 683,
+    "timeDay": 466,
+    "timeWeek": 683,
+    "timeMonth": 678,
     "timeYear": 650,
     "dailyMinutesDown": {
       "2026-01-11": 21,
@@ -538,11 +539,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 987,
-    "timeDay": 1404,
-    "timeWeek": 1048,
-    "timeMonth": 1026,
-    "timeYear": 1008,
+    "time": 990,
+    "timeDay": 2263,
+    "timeWeek": 1233,
+    "timeMonth": 1043,
+    "timeYear": 1012,
     "dailyMinutesDown": {}
   }
 ]
